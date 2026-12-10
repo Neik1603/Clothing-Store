@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ClothingStore" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorSurfaceVariant">#E3F1EF</item>
+        <item name="colorSecondaryContainer">#CDEDE9</item>
+        <item name="colorOnSecondaryContainer">#00201D</item>
+    </style>
+
+    <style name="Theme.ClothingStore" parent="Base.Theme.ClothingStore" />
+
+    <!-- Giao diện tối xanh ngọc, dùng riêng cho màn hình đăng nhập -->
+    <style name="ThemeOverlay.ClothingStore.Dark" parent="ThemeOverlay.Material3.Dark">
+        <item name="colorPrimary">@color/teal_accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">#E3F1EF</item>
+        <item name="colorOnSurfaceVariant">#A9C4C1</item>
+        <item name="colorOutline">@color/outline_dark</item>
+        <item name="colorSecondaryContainer">#1E4F4B</item>
+        <item name="colorOnSecondaryContainer">#D6F5F1</item>
+    </style>
+</resources>

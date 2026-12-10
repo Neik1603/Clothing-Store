@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (dark). -->
+    <style name="Base.Theme.ClothingStore" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/teal_accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorSurfaceVariant">#17333A</item>
+        <item name="colorSecondaryContainer">#1E4F4B</item>
+        <item name="colorOnSecondaryContainer">#D6F5F1</item>
+        <item name="android:colorBackground">#061819</item>
+    </style>
+</resources>

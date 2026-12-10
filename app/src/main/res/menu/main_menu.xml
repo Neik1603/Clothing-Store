@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_sales"
+        android:title="Bán hàng"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_sort"
+        android:title="Sắp xếp"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_customers"
+        android:title="Khách hàng"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_orders"
+        android:title="Lịch sử hóa đơn"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_stats"
+        android:title="Thống kê"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_logout"
+        android:title="Đăng xuất"
+        app:showAsAction="never" />
+</menu>

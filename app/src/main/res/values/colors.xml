@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_dark">#00695C</color>
+    <color name="brand">#00897B</color>
+    <color name="brand_light">#E0F2F1</color>
+    <color name="brand_up">#2E7D32</color>
+    <color name="brand_down">#C62828</color>
+
+    <!-- Bảng màu tối xanh ngọc (đăng nhập, hóa đơn...) -->
+    <color name="bg_dark_top">#0C2E2C</color>
+    <color name="bg_dark_bottom">#031011</color>
+    <color name="surface_dark">#102628</color>
+    <color name="outline_dark">#44605E</color>
+    <color name="teal_accent">#5BE5DA</color>
+    <color name="on_accent">#00302C</color>
+    <color name="logo_teal">#1F8F86</color>
+</resources>
